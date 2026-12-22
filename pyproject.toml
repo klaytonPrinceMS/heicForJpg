@@ -1,6 +1,6 @@
 [project]
 name = "heicforjpg"
-version = "0.1.0"
+version = "1.0.261208"
 description = ""
 authors = [
     {name = "Klayton Prince",email = "146005906+klaytonPrinceMS@users.noreply.github.com"}
@@ -14,6 +14,8 @@ dependencies = [
     "mkdocs-material (>=9.8.3,<10.0.0)"
 ]
 
+[tool.poetry]
+package-mode = false
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]

@@ -1,1 +1,38 @@
-site_name: My Docs
+site_name: heicForJpg Docs
+site_description: Conversor seguro de HEIC para JPG — conformidade LGPD
+site_author: PRINCE, K.B. (Analista de Sistemas)
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: teal
+      accent: amber
+    - scheme: slate
+      primary: teal
+      accent: amber
+  features:
+    - navigation.tabs
+    - navigation.instant
+    - search.highlight
+    - search.share
+
+docs_dir: docs
+
+nav:
+  - Início: index.md
+  - Instalação: installation.md
+  - Uso: usage.md
+  - Segurança: security.md
+  - Testes: testing.md
+  - API Reference: api.md
+
+repo_url: https://github.com/klaytonPrinceMS/heicForJpg
+edit_uri: edit/main/docs/
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
